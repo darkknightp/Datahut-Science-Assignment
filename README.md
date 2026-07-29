@@ -1,4 +1,4 @@
-# Data Science Internship @ Datahut --- Assignment Round (Jan 2026)
+# Nike Men's Shoe Web Scraping and EDA
 
 ## Project Overview
 
